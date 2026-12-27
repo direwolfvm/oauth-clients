@@ -1,0 +1,1 @@
+{"client_id":"https://direwolfvm.github.io/oauth-clients/studio.json","client_name":"Local Studio","client_uri":"https://direwolfvm.github.io","redirect_uris":["http://localhost/foxy/callback","http://127.0.0.1/foxy/callback"],"grant_types":["authorization_code","refresh_token"],"response_types":["code"],"application_type":"native","token_endpoint_auth_method":"none"}
